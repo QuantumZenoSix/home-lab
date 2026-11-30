@@ -10,7 +10,7 @@ This document covers what is monitored, when alerts fire, what runs on a schedul
 | Signal (via signal-cli-rest-api) | Receives Uptime Kuma failure alerts | Phone |
 | Beszel | CPU, memory, disk, network, and temperature history for the host and each container | `http://ada-pi-server:8090` |
 
-Uptime Kuma and Beszel both run **on the Pi they monitor**. When the whole host goes down, both go down with it and **no alert is sent**. If the dashboards don't load and no Signal alerts have arrived, treat that silence as a possible host outage.
+Uptime Kuma and Beszel both run **on the Pi they monitor**. When the whole host goes down, both go down with it and **no alert is sent**. If the dashboards don't load and no Signal alerts have arrived, treat that silence as a possible host outage. [Healthchecks.io](https://healthchecks.io) is a decent alternative for monitoring as well.
 
 ## Uptime Kuma checks
 
