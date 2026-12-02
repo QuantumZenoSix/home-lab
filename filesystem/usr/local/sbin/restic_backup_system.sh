@@ -18,7 +18,8 @@ if ! flock -w 3600 9; then
     exit 1
 fi
 
-
+export HOME=/root
+export XDG_CACHE_HOME=/root/.cache
 
 
 function backup(){
